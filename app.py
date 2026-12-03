@@ -156,7 +156,7 @@ def descripcion(act, razones, corta=False):
     return (f"Por tus respuestas, se nota que {perfil}. "
             f"Por eso {act} es la actividad que mejor encaja con tu forma de ser.")
 
-# 6. INTERFAZ GRÁFICA
+# INTERFAZ GRÁFICA
 FONDO      = "#f3ecfb"
 TARJETA    = "#ffffff"
 MORADO     = "#7c3aed"
